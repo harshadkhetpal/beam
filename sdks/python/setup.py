@@ -164,7 +164,7 @@ milvus_dependency = ['pymilvus>=2.5.10,<3.0.0']
 
 ml_base = [
     'embeddings>=0.0.4', # 0.0.3 crashes setuptools
-    'google-adk>1.27.0',
+    'google-adk==1.18.0', # because of pyarrow versions mismatch
     'onnxruntime',
     'langchain',
     'sentence-transformers>=2.2.2',
